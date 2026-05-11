@@ -1,0 +1,13 @@
+# Multi-VLAN Corporate Network with L3 Routing
+
+## Project Overview
+This project demonstrates a secure corporate network architecture using Cisco devices. It features 3 VLANs, Inter-VLAN routing on a Layer 3 Switch, and Port Security.
+
+## Key Features
+- **VLAN 10, 20, 30** implementation.
+- **SVI (Switch Virtual Interfaces)** for routing.
+- **Port Security (Sticky MAC)** on access ports.
+- **Console & VTY passwords** with encryption.
+
+## Topology
+![Network Topology](images/topology.png)
